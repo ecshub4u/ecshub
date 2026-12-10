@@ -49,8 +49,9 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <meta name="theme-color" content="#00a884">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@latest/devicon.min.css">
+  <link rel="preload" href="fonts/fontawesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="fonts/devicon/devicon.css">
   <style>
     :root {
       --wa-green: #00a884;
@@ -1260,7 +1261,7 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "ECSHub",
-    "alternateName": "ECS Hub",
+    "alternateName": ["ECS Hub", "ECSHub Study Portal", "ecshub"],
     "url": "https://ecshub4u.github.io/ecshub/"
   }
   </script>
@@ -2027,7 +2028,7 @@
       // Quick, like WhatsApp's own splash: logo fades in, holds briefly,
       // then the logo/credit fade out fast (so nothing ghosts over the
       // real content), and only then does the empty backdrop fade away.
-      const MIN_SHOW_MS = 1600;
+      const MIN_SHOW_MS = 500;
       const CONTENT_FADE_MS = 180;
       const FADE_MS = 500;
       const startedAt = performance.now();
@@ -2053,14 +2054,15 @@
         }, wait);
       }
 
-      if (document.readyState === 'complete') {
+      // Don't wait for analytics/icon fonts ('load'); hide as soon as the page HTML is ready.
+      if (document.readyState !== 'loading') {
         hideSplash();
       } else {
-        window.addEventListener('load', hideSplash, { once: true });
+        document.addEventListener('DOMContentLoaded', hideSplash, { once: true });
       }
 
       // Safety net: even on a slow/offline load, never trap the user.
-      setTimeout(hideSplash, 4000);
+      setTimeout(hideSplash, 2000);
     })();
 
     /* ---------- PWA ---------- */

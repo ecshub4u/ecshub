@@ -1,0 +1,6 @@
+/* Devicon 2.16.0 (MIT) — trimmed to the 3 icons ECSHub uses */
+@font-face{font-family:"devicon";src:url("devicon.woff2") format("woff2");font-weight:normal;font-style:normal;font-display:swap}
+[class^=devicon-],[class*=" devicon-"]{font-family:"devicon" !important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.devicon-bootstrap-plain:before{content:"\e950"}
+.devicon-cplusplus-plain:before{content:"\e99a"}
+.devicon-html5-plain:before{content:"\ea67"}
