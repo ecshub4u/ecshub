@@ -24,7 +24,7 @@
     },
     {
       "src": "ecshub_logo.png",
-      "sizes": "192x192",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
     }
