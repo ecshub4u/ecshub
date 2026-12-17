@@ -36,28 +36,25 @@ jobs:
         with:
           python-version: "3.x"
 
-      # 3. Regenerate index.html's fileTree and sitemap.xml from the
-      #    current folders. Safe to run on every push, not just ones that
-      #    touched a year folder — it's fast, and it's a no-op commit if
-      #    nothing actually changed.
+      # 3. Regenerate every derived file from the study folders.
+      #    The updater changes index.html's fileTree and creates the
+      #    static catalog, sitemap, and AI-friendly llms.txt file.
       - name: Run ECSHub updater
         run: python update.py
 
-      # 4. Commit + push the generated files, only if something changed.
-      #    "[skip ci]" in the message stops this commit from re-triggering
-      #    this same workflow — without it, the bot's own push would kick
-      #    off another run, which would kick off another commit, and so on.
+      # 4. Commit generated files only when something changed.
+      #    [skip ci] prevents the generated commit from starting another run.
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add index.html sitemap.xml
+          git add index.html sitemap.xml catalog.html llms.txt
 
           if git diff --cached --quiet; then
             echo "No generated changes to commit."
           else
-            git commit -m "auto: sync website data [skip ci]"
+            git commit -m "auto: sync ECSHub indexes [skip ci]"
             git push origin HEAD:main
           fi
 
@@ -65,7 +62,7 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      # 6. Build a clean production folder (excludes dev-only files)
+      # 6. Build a clean production folder (exclude development-only files)
       - name: Prepare production site
         run: |
           rm -rf _site
@@ -80,15 +77,13 @@ jobs:
             --exclude='README.md' \
             ./ _site/
 
-      # 7. Upload it as the Pages artifact
+      # 7. Upload the Pages artifact
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
 
-      # 8. Deploy — this is the ONLY deployment step in the whole
-      #    pipeline now, so there's no more risk of two workflows
-      #    racing to publish two different snapshots.
+      # 8. Deploy the generated website
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
