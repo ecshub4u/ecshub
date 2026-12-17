@@ -431,34 +431,34 @@
   - [Previous Year Question Paper / October_November_2025.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/OPERATING%20SYSTEMS/Previous%20Year%20Question%20Paper/October_November_2025.pdf)
   - [Syllabus.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/OPERATING%20SYSTEMS/Syllabus.pdf)
 
-- **READING TEXTS IN INDIAN ENGLISH-I**
-  - [ENGLISH SYLLABUS.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-I/ENGLISH%20SYLLABUS.pdf)
-  - [notes / Poetry.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-I/notes/Poetry.pdf)
-  - [notes / Reading Texts in Indian English  I.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-I/notes/Reading%20Texts%20in%20Indian%20English%20%20I.pdf)
-  - [notes / Short Stories.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-I/notes/Short%20Stories.pdf)
-  - [Previous Year Question Paper / March_April_2026.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-I/Previous%20Year%20Question%20Paper/March_April_2026.pdf)
-  - [Previous Year Question Paper / October_November_2025.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-I/Previous%20Year%20Question%20Paper/October_November_2025.pdf)
+- **Reading Texts in Indian English-I**
+  - [ENGLISH SYLLABUS.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Reading%20Texts%20in%20Indian%20English-I/ENGLISH%20SYLLABUS.pdf)
+  - [notes / Poetry.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Reading%20Texts%20in%20Indian%20English-I/notes/Poetry.pdf)
+  - [notes / Reading Texts in Indian English  I.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Reading%20Texts%20in%20Indian%20English-I/notes/Reading%20Texts%20in%20Indian%20English%20%20I.pdf)
+  - [notes / Short Stories.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Reading%20Texts%20in%20Indian%20English-I/notes/Short%20Stories.pdf)
+  - [Previous Year Question Paper / March_April_2026.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Reading%20Texts%20in%20Indian%20English-I/Previous%20Year%20Question%20Paper/March_April_2026.pdf)
+  - [Previous Year Question Paper / October_November_2025.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Reading%20Texts%20in%20Indian%20English-I/Previous%20Year%20Question%20Paper/October_November_2025.pdf)
 
-- **STATISTICS AND PYTHON**
-  - [Practical Exam Question Paper / 2025 / SET B .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2025/SET%20B%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET A .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20A%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET B .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20B%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET C .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20C%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET D .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20D%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET E .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20E%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET F .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20F%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET G .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20G%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET H .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20H%20.pdf)
-  - [Practical Exam Question Paper / 2026 / SET I .PDF](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Practical%20Exam%20Question%20Paper/2026/SET%20I%20.PDF)
-  - [Stat and Python practical.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20AND%20PYTHON/Stat%20and%20Python%20practical.pdf)
+- **Statistics and Python**
+  - [Practical Exam Question Paper / 2025 / SET B .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2025/SET%20B%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET A .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20A%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET B .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20B%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET C .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20C%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET D .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20D%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET E .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20E%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET F .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20F%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET G .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20G%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET H .pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20H%20.pdf)
+  - [Practical Exam Question Paper / 2026 / SET I .PDF](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Practical%20Exam%20Question%20Paper/2026/SET%20I%20.PDF)
+  - [Stat and Python practical.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/Statistics%20and%20Python/Stat%20and%20Python%20practical.pdf)
 
 - **STATISTICS FOR DATA SCIENCE  I**
   - [notes / unit 1 population and sampling.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/unit%201%20population%20and%20sampling.pdf)
   - [notes / unit 2 data condensation and graphical method.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/unit%202%20data%20condensation%20and%20graphical%20method.pdf)
   - [notes / Unit 3 Measures of Central Tendency.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/Unit%203%20Measures%20of%20Central%20Tendency.pdf)
   - [notes / Unit 4 Measures_of Dispersion.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/Unit%204%20Measures_of%20Dispersion.pdf)
-  - [notes / Unit 5 Correlation.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/Unit%205%20Correlation.pdf)
-  - [notes / Unit 6 Regression.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/Unit%206%20Regression.pdf)
+  - [notes / unit 5 correlation.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/unit%205%20correlation.pdf)
+  - [notes / unit 6 Regression.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/notes/unit%206%20Regression.pdf)
   - [Practical Assignment / Assignment 01.html](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/Practical%20Assignment/Assignment%2001.html)
   - [Practical Assignment / assignment 02.html](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/Practical%20Assignment/assignment%2002.html)
   - [Practical Assignment / Assignment 03 .html](https://ecshub4u.github.io/ecshub/second%20year/sem%20III/STATISTICS%20FOR%20DATA%20SCIENCE%20%20I/Practical%20Assignment/Assignment%2003%20.html)
@@ -503,12 +503,12 @@
   - [Previous Year Question Paper / March_April_2026.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Core%20Java/Previous%20Year%20Question%20Paper/March_April_2026.pdf)
   - [Syllabus.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Core%20Java/Syllabus.pdf)
 
-- **READING TEXTS IN INDIAN ENGLISH-II**
-  - [Notes / Anreji.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-II/Notes/Anreji.pdf)
-  - [Notes / Indian_English_VVIMP_QA.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-II/Notes/Indian_English_VVIMP_QA.pdf)
-  - [Notes / Reading Texts in Indian English-II.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-II/Notes/Reading%20Texts%20in%20Indian%20English-II.pdf)
-  - [Previous Year Question Paper / March_April_2026.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-II/Previous%20Year%20Question%20Paper/March_April_2026.pdf)
-  - [Syllabus.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/READING%20TEXTS%20IN%20INDIAN%20ENGLISH-II/Syllabus.pdf)
+- **Reading Texts in Indian English-II**
+  - [Notes / Anreji.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Reading%20Texts%20in%20Indian%20English-II/Notes/Anreji.pdf)
+  - [Notes / Indian_English_VVIMP_QA.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Reading%20Texts%20in%20Indian%20English-II/Notes/Indian_English_VVIMP_QA.pdf)
+  - [Notes / Reading Texts in Indian English-II.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Reading%20Texts%20in%20Indian%20English-II/Notes/Reading%20Texts%20in%20Indian%20English-II.pdf)
+  - [Previous Year Question Paper / March_April_2026.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Reading%20Texts%20in%20Indian%20English-II/Previous%20Year%20Question%20Paper/March_April_2026.pdf)
+  - [Syllabus.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Reading%20Texts%20in%20Indian%20English-II/Syllabus.pdf)
 
 - **Relational Database Management System**
   - [Notes / BCS-DBMS Unit-4 Recovery Atomictiy.docx.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Relational%20Database%20Management%20System/Notes/BCS-DBMS%20Unit-4%20Recovery%20Atomictiy.docx.pdf)
