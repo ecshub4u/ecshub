@@ -501,6 +501,7 @@
   - [Practical Exam Question Paper / Practical_Exam_Core_Java_Set_A.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Core%20Java/Practical%20Exam%20Question%20Paper/Practical_Exam_Core_Java_Set_A.pdf)
   - [Practical Question.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Core%20Java/Practical%20Question.pdf)
   - [Previous Year Question Paper / March_April_2026.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Core%20Java/Previous%20Year%20Question%20Paper/March_April_2026.pdf)
+  - [Reference Books / Core Java by Dr. R. Nageshwar Rao..pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Core%20Java/Reference%20Books/Core%20Java%20by%20Dr.%20R.%20Nageshwar%20Rao..pdf)
   - [Syllabus.pdf](https://ecshub4u.github.io/ecshub/second%20year/sem%20Iv/Core%20Java/Syllabus.pdf)
 
 - **Reading Texts in Indian English-II**
