@@ -87,3 +87,92 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # 9. Notify IndexNow after the site has been deployed.
+      #    The API key is read from the public verification file in the repo.
+      - name: Submit changed pages to IndexNow
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        env:
+          BASE_SHA: ${{ github.event.before }}
+          SITE_BASE_URL: https://ecshub4u.github.io/ecshub/
+          INDEXNOW_HOST: ecshub4u.github.io
+          INDEXNOW_KEY_FILE: ff810729db964e7e92fad5f461883a53.txt
+          INDEXNOW_KEY_LOCATION: https://ecshub4u.github.io/ecshub/ff810729db964e7e92fad5f461883a53.txt
+        run: |
+          set -euo pipefail
+
+          # For manual runs, compare the latest commit with its parent.
+          if [ -z "${BASE_SHA}" ] || [ "${BASE_SHA}" = "0000000000000000000000000000000000000000" ]; then
+            BASE_SHA="$(git rev-parse HEAD^ 2>/dev/null || git rev-parse HEAD)"
+          fi
+
+          # Include both old and new paths for renames/deletions.
+          git diff --name-only --no-renames "${BASE_SHA}" HEAD > changed-files.txt || true
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          base_url = "https://ecshub4u.github.io/ecshub/"
+          allowed_extensions = {".html", ".htm", ".pdf"}
+          excluded_names = {
+              "ff810729db964e7e92fad5f461883a53.txt",
+          }
+
+          urls = set()
+          for raw in Path("changed-files.txt").read_text(encoding="utf-8").splitlines():
+              path = raw.strip().replace("\\", "/")
+              if not path or path.startswith(".github/") or path in excluded_names:
+                  continue
+
+              suffix = Path(path).suffix.lower()
+              if suffix not in allowed_extensions:
+                  continue
+
+              # index.html is the site's canonical homepage URL.
+              if path.lower() == "index.html":
+                  urls.add(base_url)
+                  continue
+
+              encoded_path = "/".join(quote(part, safe="") for part in path.split("/"))
+              urls.add(base_url + encoded_path)
+
+          payload = {
+              "host": "ecshub4u.github.io",
+              "key": Path("ff810729db964e7e92fad5f461883a53.txt").read_text(encoding="utf-8").strip(),
+              "keyLocation": "https://ecshub4u.github.io/ecshub/ff810729db964e7e92fad5f461883a53.txt",
+              "urlList": sorted(urls),
+          }
+
+          Path("indexnow-payload.json").write_text(
+              json.dumps(payload, ensure_ascii=False),
+              encoding="utf-8"
+          )
+          print(f"Prepared {len(urls)} URL(s) for IndexNow.")
+          for url in sorted(urls):
+              print(f" - {url}")
+          PY
+
+          URL_COUNT="$(python -c 'import json; print(len(json.load(open("indexnow-payload.json", encoding="utf-8"))["urlList"]))')"
+
+          if [ "${URL_COUNT}" -eq 0 ]; then
+            echo "No changed HTML or PDF pages to submit."
+            exit 0
+          fi
+
+          HTTP_STATUS="$(curl --silent --show-error \
+            --output indexnow-response.txt \
+            --write-out "%{http_code}" \
+            --request POST \
+            --header "Content-Type: application/json; charset=utf-8" \
+            --data-binary @indexnow-payload.json \
+            https://api.indexnow.org/indexnow)"
+
+          echo "IndexNow HTTP status: ${HTTP_STATUS}"
+          if [ "${HTTP_STATUS}" != "200" ] && [ "${HTTP_STATUS}" != "202" ]; then
+            echo "IndexNow submission failed. Response:"
+            cat indexnow-response.txt
+            exit 1
+          fi
+          echo "IndexNow accepted the submitted URL list."
